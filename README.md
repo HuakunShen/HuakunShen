@@ -7,6 +7,13 @@
 - DJI Sky Pixel Aerial Photography: https://www.skypixel.com/users/djiuser-j1togd4cot0z
 - GitHub Skyline: https://git-skyline.huakun.tech/contribution/github/huakunshen
 
+Working on
+- [kunkun](https://github.com/kunkunsh/kunkun)
+- [CrossCopy](https://github.com/CrossCopy/CrossCopy)
+- [tauri-plugin-js](https://github.com/huakunshen/tauri-plugin-js)
+- [kkrpc](https://github.com/kunkunsh/kkrpc)
+- [uniview](https://github.com/HuakunShen/uniview)
+
 
 <!-- Copy-paste in your Readme.md file -->
 
